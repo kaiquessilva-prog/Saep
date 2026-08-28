@@ -1,0 +1,279 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f8fafc;
+    color: #1e293b;
+}
+
+header {
+    background: #0f172a;
+    color: white;
+    min-height: 85px;
+    padding: 18px 5%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 4px solid #f59e0b;
+}
+
+header h1 {
+    font-size: 25px;
+    margin-bottom: 5px;
+}
+
+header p {
+    color: #cbd5e1;
+    font-size: 14px;
+}
+
+header button {
+    border: 1px solid #f59e0b;
+    background: transparent;
+    color: #f59e0b;
+    padding: 10px 22px;
+    border-radius: 7px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+header button:hover {
+    background: #f59e0b;
+    color: #0f172a;
+}
+
+main {
+    width: 92%;
+    max-width: 1400px;
+    margin: 30px auto;
+}
+
+.indicadores {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 18px;
+    margin-bottom: 28px;
+}
+
+.card {
+    background: white;
+    border: 1px solid #e2e8f0;
+    border-radius: 12px;
+    padding: 22px;
+    position: relative;
+    overflow: hidden;
+}
+
+.card::before {
+    content: "";
+    position: absolute;
+    left: 0;
+    top: 0;
+    width: 5px;
+    height: 100%;
+    background: #f59e0b;
+}
+
+.card h3 {
+    color: #64748b;
+    font-size: 14px;
+    margin-bottom: 12px;
+    text-transform: uppercase;
+}
+
+.card strong {
+    font-size: 32px;
+    color: #0f172a;
+}
+
+.cadastro,
+.filtros,
+.tabela-container {
+    background: white;
+    border: 1px solid #e2e8f0;
+    border-radius: 12px;
+    padding: 25px;
+    margin-bottom: 25px;
+}
+
+.cadastro h2,
+.filtros h2 {
+    color: #0f172a;
+    font-size: 21px;
+    margin-bottom: 20px;
+}
+
+#chamadoForm {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 15px;
+}
+
+#chamadoForm input,
+#chamadoForm textarea,
+#chamadoForm select,
+.filtro-container select {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #cbd5e1;
+    border-radius: 7px;
+    background: white;
+    font-size: 14px;
+    outline: none;
+}
+
+#chamadoForm input:focus,
+#chamadoForm textarea:focus,
+#chamadoForm select:focus,
+.filtro-container select:focus {
+    border-color: #f59e0b;
+}
+
+#chamadoForm textarea {
+    grid-column: 1 / -1;
+    min-height: 100px;
+    resize: vertical;
+}
+
+#chamadoForm button {
+    grid-column: 1 / -1;
+    height: 45px;
+    border: none;
+    border-radius: 7px;
+    background: #f59e0b;
+    color: #111827;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+#chamadoForm button:hover {
+    background: #d97706;
+    color: white;
+}
+
+#mensagemCadastro {
+    grid-column: 1 / -1;
+    text-align: center;
+    font-size: 14px;
+}
+
+.filtro-container {
+    display: grid;
+    grid-template-columns: 1fr 1fr auto;
+    gap: 12px;
+}
+
+#btnFiltrar {
+    padding: 0 25px;
+    border: none;
+    border-radius: 7px;
+    background: #0f172a;
+    color: white;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+#btnFiltrar:hover {
+    background: #1e293b;
+}
+
+.tabela-container {
+    overflow-x: auto;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    min-width: 900px;
+}
+
+th {
+    background: #0f172a;
+    color: white;
+    padding: 14px;
+    text-align: left;
+    font-size: 13px;
+}
+
+td {
+    padding: 13px;
+    border-bottom: 1px solid #e2e8f0;
+    font-size: 14px;
+}
+
+tr:hover td {
+    background: #f8fafc;
+}
+
+.acao {
+    border: none;
+    padding: 7px 12px;
+    border-radius: 6px;
+    cursor: pointer;
+    font-weight: bold;
+    font-size: 12px;
+}
+
+.editar {
+    background: #f59e0b;
+    color: #111827;
+}
+
+.excluir {
+    background: #ef4444;
+    color: white;
+}
+
+.editar:hover {
+    background: #d97706;
+    color: white;
+}
+
+.excluir:hover {
+    background: #dc2626;
+}
+
+@media (max-width: 900px) {
+    .indicadores {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    #chamadoForm {
+        grid-template-columns: 1fr;
+    }
+
+    .filtro-container {
+        grid-template-columns: 1fr;
+    }
+
+    #btnFiltrar {
+        height: 45px;
+    }
+}
+
+@media (max-width: 600px) {
+    .indicadores {
+        grid-template-columns: 1fr;
+    }
+
+    header {
+        padding: 18px;
+        gap: 15px;
+    }
+
+    main {
+        width: 94%;
+    }
+
+    .cadastro,
+    .filtros,
+    .tabela-container {
+        padding: 18px;
+    }
+}

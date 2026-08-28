@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard - Suporte Técnico</title>
+    <link rel="stylesheet" href="../css/dashboard.css">
+</head>
+<body>
+
+    <header>
+        <div>
+            <h1>Suporte Técnico</h1>
+            <p id="usuarioLogado"></p>
+        </div>
+
+        <button id="btnSair">Sair</button>
+    </header>
+
+    <main>
+
+        <section class="indicadores">
+
+            <div class="card">
+                <h3>Abertos</h3>
+                <strong id="abertos">0</strong>
+            </div>
+
+            <div class="card">
+                <h3>Em andamento</h3>
+                <strong id="andamento">0</strong>
+            </div>
+
+            <div class="card">
+                <h3>Concluídos</h3>
+                <strong id="concluidos">0</strong>
+            </div>
+
+            <div class="card">
+                <h3>Total</h3>
+                <strong id="total">0</strong>
+            </div>
+
+        </section>
+
+        <section class="cadastro">
+
+            <h2>Novo chamado</h2>
+
+            <form id="chamadoForm">
+
+                <input
+                    type="text"
+                    id="titulo"
+                    placeholder="Título"
+                >
+
+                <textarea
+                    id="descricao"
+                    placeholder="Descrição"
+                ></textarea>
+
+                <input
+                    type="text"
+                    id="categoria"
+                    placeholder="Categoria"
+                >
+
+                <select id="prioridade">
+                    <option value="">Selecione a prioridade</option>
+                    <option value="baixa">Baixa</option>
+                    <option value="média">Média</option>
+                    <option value="alta">Alta</option>
+                </select>
+
+                <select id="usuarioResponsavel">
+                    <option value="">Selecione o responsável</option>
+                </select>
+
+                <button type="submit">Cadastrar chamado</button>
+
+                <p id="mensagemCadastro"></p>
+
+            </form>
+
+        </section>
+
+        <section class="filtros">
+
+            <h2>Chamados</h2>
+
+            <div class="filtro-container">
+
+                <select id="filtroStatus">
+                    <option value="">Todos os status</option>
+                    <option value="aberto">Aberto</option>
+                    <option value="em andamento">Em andamento</option>
+                    <option value="concluído">Concluído</option>
+                </select>
+
+                <select id="filtroPrioridade">
+                    <option value="">Todas as prioridades</option>
+                    <option value="baixa">Baixa</option>
+                    <option value="média">Média</option>
+                    <option value="alta">Alta</option>
+                </select>
+
+                <button id="btnFiltrar">Filtrar</button>
+
+            </div>
+
+        </section>
+
+        <section class="tabela-container">
+
+            <table>
+
+                <thead>
+                    <tr>
+                        <th>ID</th>
+                        <th>Título</th>
+                        <th>Categoria</th>
+                        <th>Prioridade</th>
+                        <th>Status</th>
+                        <th>Responsável</th>
+                        <th>Data</th>
+                        <th>Ações</th>
+                    </tr>
+                </thead>
+
+                <tbody id="tabelaChamados"></tbody>
+
+            </table>
+
+        </section>
+
+    </main>
+
+    <script src="../js/dashboard.js"></script>
+
+</body>
+</html>
