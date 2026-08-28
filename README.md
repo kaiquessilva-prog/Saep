@@ -141,3 +141,19 @@ suporte_tecnico/
 ## Objetivo
 
 O objetivo é ter um sistema simples para cadastrar e acompanhar chamados técnicos, usando frontend, API, backend e banco de dados.
+
+
+<img width="1289" height="852" alt="Captura de tela 2026-08-28 153946" src="https://github.com/user-attachments/assets/c5f2afca-428e-43c6-967e-7498dd404423" />
+
+<img width="592" height="249" alt="Captura de tela 2026-08-28 160339" src="https://github.com/user-attachments/assets/dac6420f-bb48-4fb2-b50c-f1522b69137f" />
+
+<img width="713" height="656" alt="Captura de tela 2026-08-28 160901" src="https://github.com/user-attachments/assets/e18db586-1861-4ea3-9b2c-50c9ab847b25" />
+
+<img width="1898" height="984" alt="Captura de tela 2026-08-28 170603" src="https://github.com/user-attachments/assets/b88cdbf2-abec-4b2e-b790-0b7e39075bad" />
+
+<img width="1898" height="984" alt="Captura de tela 2026-08-28 170603" src="https://github.com/user-attachments/assets/e51b2538-675b-4a98-b17b-c70d935492b4" />
+
+<img width="296" height="402" alt="image" src="https://github.com/user-attachments/assets/2dadf064-31fe-42d1-b516-9c0350e70205" />
+
+
+
