@@ -1,14 +1,18 @@
 {
   "name": "backend",
   "version": "1.0.0",
-  "description": "",
+  "description": "Sistema para cadastro, consulta, atualização e controle de chamados técnicos",
   "main": "server.js",
   "scripts": {
     "test": "echo \"Error: no test specified\" && exit 1",
     "start": "node server.js"
   },
-  "keywords": [],
-  "author": "",
+  "keywords": [  
+  "api",
+  "node.js",
+  "mysql",
+  "crud"],
+  "author": "Kaique",
   "license": "ISC",
   "type": "commonjs",
   "dependencies": {
